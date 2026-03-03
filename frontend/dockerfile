@@ -1,0 +1,24 @@
+# Build stage
+FROM node:20-alpine AS build
+WORKDIR /app
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+RUN npm run build
+
+# ---------- Production Stage ----------
+FROM nginx:alpine
+WORKDIR /usr/share/nginx/html
+
+# Remove default nginx files
+RUN rm -rf ./*
+
+# Copy built files from build stage
+COPY --from=build /app/dist .
+
+# Expose port
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\webapp5.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:webapp5.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:data\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|c:\\projects\\react_asp_docker_comp\\api\\webapp5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47AFD3B0-53B5-D66D-7402-B838B8F6E1FA}|WebApp5.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebApp5",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\WebApp5.csproj",
+              "RelativeDocumentMoniker": "WebApp5.csproj",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\WebApp5.csproj",
+              "RelativeToolTip": "WebApp5.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T17:15:29.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T17:15:25.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T16:07:23.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Data\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\MyDbContext.cs",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Data\\MyDbContext.cs",
+              "RelativeToolTip": "Data\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T16:07:07.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T16:06:11.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T16:03:58.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\REACT_ASP_DOCKER_COMP\\api\\WebApp5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T15:58:26.825Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
